@@ -21,11 +21,11 @@ Quantization, model optimization, and figuring out the best speed/quality trade-
 
 **[QuantEase](https://github.com/winnie-wildin/quantease)** — Platform for testing quantized models vs cloud LLMs. Benchmarks quality, speed, and size trade-offs for GGUF models.
 
-**[Object Detection API](https://github.com/winnie-wildin/object-detection)** — YOLOv8 microservice with FastAPI. Dockerized, outputs bounding boxes and annotated images.
+**[Object Detection API](https://github.com/winnie-wildin/object-detection-app)** — YOLOv8 microservice with FastAPI. Dockerized, outputs bounding boxes and annotated images.
 
-**[Section Retriever](https://github.com/winnie-wildin/section-retriever)** — Semantic search with FAISS and transformers. Three different retrieval strategies.
+**[Section Retriever](https://github.com/winnie-wildin/FAISSect)** — Semantic search with FAISS and transformers. Three different retrieval strategies.
 
-**[Asha Bot](https://github.com/winnie-wildin/asha-bot)** — Career assistant with RAG, bias detection, and live job search.
+**[Asha Bot](https://github.com/winnie-wildin/ASHACHAT)** — Career assistant with RAG, bias detection, and live job search.
 
 ---
 
