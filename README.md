@@ -52,6 +52,4 @@ GenAI design automation with multimodal LLMs, which cut manual template creation
 
 ---
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=winnie-wildin&layout=compact&theme=vue&hide_border=true)
-
 💬 Open to collaborating on applied AI, on-device models and AI safety.
